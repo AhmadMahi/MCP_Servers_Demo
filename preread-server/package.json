@@ -1,0 +1,25 @@
+{
+  "name": "preread-generator-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for generating pre-read PDFs on any topic",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": ["mcp", "pdf", "preread", "summary"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "pdfkit": "^0.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pdfkit": "^0.13.5",
+    "typescript": "^5.7.2"
+  }
+}
